@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#e9e9df"/>
+  <circle cx="850" cy="210" r="115" fill="#e8cdb5"/>
+  <path d="M245 800V390a355 355 0 0 1 710 0v410" fill="#b6b9a2"/>
+  <path d="M390 800V450a210 210 0 0 1 420 0v350" fill="#f8f5ef"/>
+  <text x="600" y="690" fill="#59634f" font-family="Georgia,serif" font-size="38" text-anchor="middle">Photo coming soon</text>
+</svg>
