@@ -34,11 +34,12 @@ Place media in `public/resources`, which is published at `/resources`:
 | Thank-you sticker | `sticker/Thank_You_Wedding_Invitation_Sticker.png` |
 | Wedding video | `videos/wedding-film.mp4` |
 | Reception video | `videos/reception-film.mp4` |
+| Combined wedding and reception video | `videos/combined-wedding-reception-film.mp4` |
 
-A temporary illustration is shown when a photo is missing. The video section
-switches to the player when its matching video file is present. The wedding
-preview appears only with the wedding section, and the reception preview only
-with the reception section.
+A temporary illustration is shown when a photo is missing. One shared video
+preview appears after the selected event sections: `?pages=wedding` uses the
+wedding video, `?pages=reception` uses the reception video, and
+`?pages=wedding,reception` uses the combined video.
 
 The wedding and reception invitation images fit without cropping. Select
 **View full image** on either one to open its full-size version.

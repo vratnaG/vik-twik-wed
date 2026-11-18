@@ -59,6 +59,12 @@ const eventDetails = {
 
 export const events = eventDetails;
 
+export const combinedEventsVideo = {
+  eyebrow: "The wedding and reception",
+  image: "/resources/images/wedding-hero.png",
+  video: "/resources/videos/combined-wedding-reception-film.mp4",
+};
+
 export const couple = [
   {
     id: "groom",

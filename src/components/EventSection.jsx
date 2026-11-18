@@ -1,6 +1,5 @@
 import { contactEmail } from "../data/wedding.js";
 import { createRsvpMailto } from "../utils/rsvp.js";
-import { EventVideo } from "./EventVideo.jsx";
 import { Photo } from "./Photo.jsx";
 
 export function EventSection({ event }) {
@@ -38,7 +37,6 @@ export function EventSection({ event }) {
           </a>
         </div>
       </div>
-      <EventVideo event={event} />
     </article>
   );
 }

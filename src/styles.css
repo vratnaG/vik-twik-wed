@@ -284,7 +284,8 @@ h4 {
 }
 
 .event-video {
-  margin-top: 48px;
+  max-width: 1120px;
+  margin: 0 auto 70px;
   padding: 48px;
   background: #e9e9df;
   text-align: center;
@@ -509,6 +510,7 @@ footer {
   }
 
   .event-video {
+    margin: 0 7vw 56px;
     padding: 36px 5vw;
   }
 
@@ -525,10 +527,6 @@ footer {
 
   .event-card {
     padding: 44px 0;
-  }
-
-  .event-video {
-    margin-top: 36px;
   }
 
   .profile-grid {

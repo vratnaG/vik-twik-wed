@@ -1,8 +1,10 @@
 import { CoupleProfiles, PersonPage } from "./components/CoupleProfiles.jsx";
 import { EventSection } from "./components/EventSection.jsx";
 import { ContactSection } from "./components/ContactSection.jsx";
+import { EventVideo } from "./components/EventVideo.jsx";
 import { createRsvpMailto } from "./utils/rsvp.js";
 import {
+  combinedEventsVideo,
   contactEmail,
   contactNumber,
   couple,
@@ -35,6 +37,9 @@ const showWedding = selectedPageSet.has("wedding");
 const showReception = selectedPageSet.has("reception");
 const selectedEvents = [events.wedding, events.reception]
   .filter((event) => selectedPageSet.has(event.id));
+const selectedVideo = selectedEvents.length > 1
+  ? combinedEventsVideo
+  : selectedEvents[0];
 const heroRsvpEvents = selectedEvents.length > 0 ? selectedEvents : [events.wedding];
 const heroRsvpLink = createRsvpMailto(contactEmail, heroRsvpEvents);
 
@@ -90,6 +95,7 @@ function App() {
                 {showReception && <EventSection event={events.reception} />}
               </section>
             )}
+            {selectedVideo && <EventVideo event={selectedVideo} />}
             {visiblePeople.length > 0 && <CoupleProfiles people={visiblePeople} />}
           </>
         )}
