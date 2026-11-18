@@ -82,10 +82,10 @@ export const couple = [
     familyDetails: {
       "Father": "Mr. Shiv Shankar Maurya",
       "Mother": "Mrs. Sushma Maurya",
-      "Elder Brother": "Mr. Mayank Maurya",
-      "Sister-in-law": "Mrs. Sonali Galav",
       "Elder Sister": "Mrs. Anika Maurya",
-      "Brother-in-law": "Mr. Arvind Maurya"
+      "Brother-in-law": "Mr. Arvind Maurya",
+      "Elder Brother": "Mr. Mayank Maurya",
+      "Sister-in-law": "Mrs. Sonali Galav"
     }
   }
 ];
