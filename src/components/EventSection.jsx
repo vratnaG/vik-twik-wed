@@ -1,5 +1,6 @@
 import { contactEmail } from "../data/wedding.js";
 import { createRsvpMailto } from "../utils/rsvp.js";
+import { EventCountdown } from "./EventCountdown.jsx";
 import { Photo } from "./Photo.jsx";
 
 export function EventSection({ event }) {
@@ -17,6 +18,7 @@ export function EventSection({ event }) {
           <p className="eyebrow">{event.eyebrow}</p>
           <h2>{event.title}</h2>
           <p>{event.description}</p>
+          {event.startsAt && <EventCountdown event={event} />}
           {event.dateVenue && <p className="event-note">{event.dateVenue}</p>}
           {event.googleMapsUrl && (
             <a

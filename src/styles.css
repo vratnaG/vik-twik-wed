@@ -261,6 +261,51 @@ h4 {
   white-space: pre-line;
 }
 
+.event-countdown {
+  margin: 24px 0;
+  border: 1px solid #e3d6c9;
+  padding: 18px;
+  background: linear-gradient(135deg, #fffdfa, #f1e8dc);
+  text-align: center;
+}
+
+.event-countdown > .eyebrow {
+  margin: 0 0 14px;
+}
+
+.countdown-units {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.countdown-unit {
+  display: grid;
+  gap: 4px;
+}
+
+.countdown-value {
+  color: #303a31;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+
+.countdown-label {
+  color: #697267;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.countdown-started {
+  margin: 0;
+  color: #a76e54;
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+}
+
 .event-map-link {
   margin-top: 0;
 }

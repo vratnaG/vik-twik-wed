@@ -80,10 +80,11 @@ as Nginx in front of it for HTTPS and domain routing. After deploying changes,
 run `npm run build` and `pm2 restart vik-twik-wed`. To launch it after a server
 reboot, run `pm2 startup` once and follow the command PM2 prints.
 
-Update event details in `src/data/wedding.js`: set `dateVenue`, `googleMapsUrl`,
-and `note` for each event. The wedding's Haldi & Mehndi at-home details are
-configured in `homeCelebration`, including its address and Google Maps URL.
-Optional map links and notes are hidden when their values are empty. Add
-comma-separated addresses to `contactEmail` and numbers to `contactNumber`;
-each is displayed as a separate email or phone link. The phone list stays
-hidden while empty.
+Update event details in `src/data/wedding.js`: set `dateVenue`, `startsAt`,
+`googleMapsUrl`, and `note` for each event. `startsAt` is an ISO date/time
+including the event's timezone and controls the countdown. The wedding's Haldi
+& Mehndi at-home details are configured in `homeCelebration`, including its
+address and Google Maps URL. Optional map links and notes are hidden when their
+values are empty. Add comma-separated addresses to `contactEmail` and numbers
+to `contactNumber`; each is displayed as a separate email or phone link. The
+phone list stays hidden while empty.

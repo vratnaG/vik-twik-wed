@@ -38,6 +38,7 @@ const eventDetails = {
     video: "/resources/videos/wedding-film.mp4",
     dateVenue:
       "12 December 2026 (Saturday)\n6:00 PM onwards\nThe Premnagar's Devam Lawn and Banquet\nMahmoodnagar, Mahilabad, Lucknow, Uttar Pradesh 226102",
+    startsAt: "2026-12-12T18:00:00+05:30",
     googleMapsUrl: "https://maps.app.goo.gl/mZXBMhGfvTcZWBos6",
     note:
       "The baraat will leave from my home at 8:30 AM. You may also reach directly to the venue.",
@@ -59,6 +60,7 @@ const eventDetails = {
     video: "/resources/videos/reception-film.mp4",
     dateVenue:
       "14 December 2026 (Monday)\n5:00 PM onwards\nRoyal Palace\nShivam Complex, Medical Road, near Arogya Mandir, Anandvibhar, Gorakhpur, Uttar Pradesh 273003",
+    startsAt: "2026-12-14T17:00:00+05:30",
     googleMapsUrl: "https://maps.app.goo.gl/LsdCN8h7DkUGXzbR6",
     note: "Please reach directly to the venue.",
   },
