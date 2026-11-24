@@ -272,6 +272,30 @@ h4 {
   white-space: pre-line;
 }
 
+.home-celebration {
+  margin-top: 24px;
+  border-left: 2px solid #a76e54;
+  padding: 16px 18px;
+  background: #fffdfa;
+}
+
+.event-copy .home-celebration > p {
+  margin: 0 0 8px;
+}
+
+.home-celebration .eyebrow {
+  color: #a76e54;
+}
+
+.home-celebration .home-celebration-venue {
+  color: #303a31;
+  font-weight: 600;
+}
+
+.home-celebration > p:not(.eyebrow) {
+  line-height: 1.7;
+}
+
 .text-link {
   display: inline-block;
   margin-top: 12px;

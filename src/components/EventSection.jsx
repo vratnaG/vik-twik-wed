@@ -29,6 +29,21 @@ export function EventSection({ event }) {
             </a>
           )}
           {event.note && <p className="event-custom-note">{event.note}</p>}
+          {event.homeCelebration && (
+            <section className="home-celebration" aria-label={event.homeCelebration.title}>
+              <p className="eyebrow">{event.homeCelebration.title}</p>
+              <p className="home-celebration-venue">{event.homeCelebration.venue}</p>
+              <p>{event.homeCelebration.address}</p>
+              <a
+                className="text-link event-map-link"
+                href={event.homeCelebration.googleMapsUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Haldi &amp; Mehndi location on Google Maps
+              </a>
+            </section>
+          )}
           <a
             className="text-link"
             href={rsvpLink}

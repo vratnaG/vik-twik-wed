@@ -41,6 +41,13 @@ const eventDetails = {
     googleMapsUrl: "https://maps.app.goo.gl/mZXBMhGfvTcZWBos6",
     note:
       "The baraat will leave from my home at 8:30 AM. You may also reach directly to the venue.",
+    homeCelebration: {
+      title: "Haldi & Mehndi",
+      venue: "Happening at home",
+      address:
+        "Shri Ram Chandra Mission Ashram Campus, near Sushant City Phase-1, Jungle Dhusar (Bhatta Chauraha), Pipraich Road, Gorakhpur 273014",
+      googleMapsUrl: "https://maps.app.goo.gl/xikjBKavf9DJwVE47",
+    },
   },
   reception: {
     id: "reception",
