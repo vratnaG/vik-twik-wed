@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { getEventStatus } from "../utils/eventStatus.js";
 
 const timeUnits = [
   ["days", 24 * 60 * 60],
@@ -22,24 +22,35 @@ function getTimeLeft(targetTime, currentTime) {
   );
 }
 
-export function EventCountdown({ event }) {
-  const targetTime = new Date(event.startsAt).getTime();
-  const [currentTime, setCurrentTime] = useState(Date.now);
-  const hasStarted = currentTime >= targetTime;
-
-  useEffect(() => {
-    const timerId = window.setInterval(() => setCurrentTime(Date.now()), 1000);
-    return () => window.clearInterval(timerId);
-  }, []);
+export function EventCountdown({ event, currentTime, nextEvent }) {
+  const targetTime = new Date(event.journeyStartsAt ?? event.startsAt).getTime();
+  const status = getEventStatus(event, currentTime);
 
   return (
     <section
-      className="event-countdown"
+      className={`event-countdown event-countdown--${status}`}
       aria-label={`Countdown to ${event.eyebrow}`}
     >
-      <p className="eyebrow">The celebration begins in</p>
-      {hasStarted ? (
-        <p className="countdown-started">The celebration has begun!</p>
+      <p className="eyebrow">
+        {status === "upcoming" ? "The celebration begins in" : "Event status"}
+      </p>
+      {status === "active" ? (
+        <p className="countdown-started">Happening now</p>
+      ) : status === "completed" ? (
+        <div>
+          <p className="countdown-started">Celebration complete</p>
+          {nextEvent && (
+            <p className="countdown-next">
+              Next up: {nextEvent.eyebrow}
+              <a
+                className="text-link"
+                href={`/?pages=wedding,reception#${nextEvent.id}`}
+              >
+                See event details
+              </a>
+            </p>
+          )}
+        </div>
       ) : (
         <div className="countdown-units" role="timer">
           {Object.entries(getTimeLeft(targetTime, currentTime)).map(([unit, value]) => (

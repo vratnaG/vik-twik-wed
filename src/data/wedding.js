@@ -39,9 +39,18 @@ const eventDetails = {
     dateVenue:
       "12 December 2026 (Saturday)\n6:00 PM onwards\nThe Premnagar's Devam Lawn and Banquet\nMahmoodnagar, Mahilabad, Lucknow, Uttar Pradesh 226102",
     startsAt: "2026-12-12T18:00:00+05:30",
+    journeyStartsAt: "2026-12-12T08:30:00+05:30",
+    endsAt: "2026-12-12T22:00:00+05:30",
+    location:
+      "The Premnagar's Devam Lawn and Banquet, Mahmoodnagar, Mahilabad, Lucknow, Uttar Pradesh 226102",
     googleMapsUrl: "https://maps.app.goo.gl/mZXBMhGfvTcZWBos6",
     note:
       "The baraat will leave from my home at 8:30 AM. You may also reach directly to the venue.",
+    schedule: [
+      { time: "8:30 AM", title: "Baraat departs from home" },
+      { time: "6:00 PM", title: "Wedding celebration begins" },
+    ],
+    baraatTrackingUrl: "",
     homeCelebration: {
       title: "Haldi & Mehndi",
       venue: "Happening at home",
@@ -61,8 +70,14 @@ const eventDetails = {
     dateVenue:
       "14 December 2026 (Monday)\n5:00 PM onwards\nRoyal Palace\nShivam Complex, Medical Road, near Arogya Mandir, Anandvibhar, Gorakhpur, Uttar Pradesh 273003",
     startsAt: "2026-12-14T17:00:00+05:30",
+    endsAt: "2026-12-14T20:30:00+05:30",
+    location:
+      "Royal Palace, Shivam Complex, Medical Road, near Arogya Mandir, Anandvibhar, Gorakhpur, Uttar Pradesh 273003",
     googleMapsUrl: "https://maps.app.goo.gl/LsdCN8h7DkUGXzbR6",
     note: "Please reach directly to the venue.",
+    schedule: [
+      { time: "5:00 PM", title: "Reception begins" },
+    ],
   },
 };
 

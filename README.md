@@ -81,8 +81,14 @@ run `npm run build` and `pm2 restart vik-twik-wed`. To launch it after a server
 reboot, run `pm2 startup` once and follow the command PM2 prints.
 
 Update event details in `src/data/wedding.js`: set `dateVenue`, `startsAt`,
-`googleMapsUrl`, and `note` for each event. `startsAt` is an ISO date/time
-including the event's timezone and controls the countdown. The wedding's Haldi
+`journeyStartsAt` (for an activity before the main event, such as the baraat),
+`endsAt`, `googleMapsUrl`, and `note` for each event. These are ISO date/times
+including the event's timezone and control the countdown and event status.
+Add schedule entries to each event's `schedule` list. Set `baraatTrackingUrl`
+to the Google Maps live-location share link when it is available; live tracking
+cannot appear until a valid share link is added. Each event also has an
+**Add to calendar** download. After both events end, the page displays a thank-you
+message and the combined event video. The wedding's Haldi
 & Mehndi at-home details are configured in `homeCelebration`, including its
 address and Google Maps URL. Optional map links and notes are hidden when their
 values are empty. Add comma-separated addresses to `contactEmail` and numbers
