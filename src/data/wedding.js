@@ -1,5 +1,5 @@
-export const contactEmail = "vratnag@gmail.com,vijay93mm@gmail.com,charianand.maurya@gmail.com";
-export const contactNumber = "+91 9795979897, +91 7905651900, +91 8967609080";
+export const contactEmail = "test@gmail.com,test@gmail.com,test@gmail.com";
+export const contactNumber = "+91 1234567890, +91 1234567890, +91 1234567890";
 
 export const pageOptions = [
   { id: "wedding", label: "Wedding" },
